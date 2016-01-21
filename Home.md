@@ -8,8 +8,13 @@ The following sections show how to use the editor.
 
 1. [Download NGSPipes Editor](#head1)
 
-The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need Java Runtime Environment (JRE)
+The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need:
+
+*  Java Runtime Environment (JRE)
  (http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+Download the editor from [here](https://github.com/ngspipes/editor/releases).
+
 2. [Init NGSPipes Editor](#head2)
 
 3. [NFSPipes Editor Sections](#head3)
@@ -28,7 +33,7 @@ The NGSPipes Editor is a Java Aplication. To deploy this it in your system you n
 
 ###<a name="head2"></a> 2. Init NGSPipes Editor
 
-###<a name="head3"></a> 3. NFSPipes Editor Sections
+###<a name="head3"></a> 3. NGSPipes Editor Sections
 
 ###<a name="head4"></a> 4. Select the tools' repository
 

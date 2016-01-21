@@ -41,21 +41,26 @@ If you have OSX and you you prefer the double click version to run the editor, i
 
 ![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
 
-
+Figure 1
 
 Then, go to the System Preferences and choose "Security and Privacy"
 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
-Figure2
+
+Figure 2
 
 The select the button "Open anyway"
+
 ![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
-Figure3
+
+Figure 3
 
 The initial GUI that appears from editor is the following:
+
 ![](https://cloud.githubusercontent.com/assets/1495120/12481598/2047c2fa-c042-11e5-866b-02cf46b2dc9f.png)
-Figure4
+
+Figure 4
 
 In the following sections will explain how to use the editor.
 
@@ -63,14 +68,16 @@ In the following sections will explain how to use the editor.
 
 The NGSPipes Editor is composed of 5 sections: utilitaries; repository; tools; commands; pipeline and menu bar.
 
-When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5),  the editor enviroment will appear similar to one of Figures 4 and 5 (it depends on the edition that we are doing).
+When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5),  the editor enviroment will appear similar to one of Figures 5 and 6 (it depends on the edition that we are doing).
 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481511/a8bc09ee-c041-11e5-8559-7d1fe010671c.png)
-Figure4
+
+Figure 5
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481812/9abc28e0-c043-11e5-9da2-2f9c72243212.png)
-Figure5
+
+Figure 6
 
 ###<a name="head4"></a> 4. Select the tools' repository
 

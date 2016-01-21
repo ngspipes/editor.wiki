@@ -8,6 +8,8 @@ The following sections show how to use the editor.
 
 1. [Download NGSPipes Editor](#head1)
 
+The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need Java Runtime Environment (JRE)
+ (http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 2. [Init NGSPipes Editor](#head2)
 
 3. [NFSPipes Editor Sections](#head3)

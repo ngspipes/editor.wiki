@@ -38,7 +38,7 @@ To run the editor, you can simple double click on the editor file or execute the
 java -jar Editor-1.0.jar.
 
 If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
-
+screen1.png
  
 
 

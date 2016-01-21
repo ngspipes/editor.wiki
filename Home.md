@@ -24,7 +24,6 @@ The following sections show how to use the editor.
 
 ###<a name="head1"></a> 1. Download NGSPipes Editor
 
-
 ###<a name="head2"></a> 2. Init NGSPipes Editor
 
 ###<a name="head3"></a> 3. NFSPipes Editor Sections
@@ -33,5 +32,5 @@ The following sections show how to use the editor.
 
 ###<a name="head5"></a> 5. Load an existing pipeline
 
-###<a name="head6"></a> 6.Multiple loaded pipelines
+###<a name="head6"></a> 6. Multiple loaded pipelines
 

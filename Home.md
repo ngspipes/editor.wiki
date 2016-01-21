@@ -6,19 +6,32 @@ The following sections show how to use the editor.
 
 ###Index
 
-1. Download NGSPipes Editor
+1. [Download NGSPipes Editor](#head1)
 
-2. Init NGSPipes Editor
+2. [Init NGSPipes Editor](#head2)
 
-3. NFSPipes Editor Sections
+3. [NFSPipes Editor Sections](#head3)
 
-4. Select the tools' repository
+4. [Select the tools' repository](#head4)
 
-3. Create a new pipeline
+3. [Create a new pipeline](#head5)
 
-4. Generate the final pipeline version to execute
+4. [Generate the final pipeline version to execute](#head6)
 
-5. Load an existing pipeline
+5. [Load an existing pipeline](#head7)
 
-6. Multiple loaded pipelines
+6. [Multiple loaded pipelines](#head8)
+
+###<a name="head1"></a> 1. Download NGSPipes Editor
+
+
+###<a name="head2"></a> 2. Init NGSPipes Editor
+
+###<a name="head3"></a> 3. NFSPipes Editor Sections
+
+###<a name="head4"></a> 4. Select the tools' repository
+
+###<a name="head5"></a> 5. Load an existing pipeline
+
+###<a name="head6"></a> 6.Multiple loaded pipelines
 

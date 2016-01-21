@@ -66,9 +66,7 @@ In the following sections will explain how to use the editor.
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections
 
-The NGSPipes Editor is composed of 5 sections: utilitaries; repository; tools; commands; pipeline and menu bar.
-
-When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5),  the editor enviroment will appear similar to one of Figures 5 and 6 (it depends on the edition that we are doing).
+When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5),  the editor enviroment will appear similar to one of Figures 5 and 6 (it depends on the edition that we are doing). 
 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481511/a8bc09ee-c041-11e5-8559-7d1fe010671c.png)
@@ -78,6 +76,14 @@ Figure 5
 ![](https://cloud.githubusercontent.com/assets/1495120/12481812/9abc28e0-c043-11e5-9da2-2f9c72243212.png)
 
 Figure 6
+
+
+The NGSPipes Editor is composed of 5 sections: utilitaries; repository; tools; commands; pipeline and menu bar.
+These sections are pointed out in Figure 7.
+
+![](https://cloud.githubusercontent.com/assets/1495120/12482135/e43e8e2a-c045-11e5-8386-f64b678c89df.png)
+
+Figure 7
 
 ###<a name="head4"></a> 4. Select the tools' repository
 

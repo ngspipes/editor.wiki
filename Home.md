@@ -35,10 +35,15 @@ Download the editor from [here](https://github.com/ngspipes/editor/releases).
 
 To run the editor, you can simple double click on the editor file or execute the following command in the command line
 
-java -jar Editor-1.0.jar.
+``java -jar Editor-1.0.jar``
 
 If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
 ![](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
+
+Then, go to the System Preferences and choose "Security and Privacy"
+![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
+
+
 
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections

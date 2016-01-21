@@ -38,7 +38,7 @@ To run the editor, you can simple double click on the editor file or execute the
 java -jar Editor-1.0.jar.
 
 If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
-
+![](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
 
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections

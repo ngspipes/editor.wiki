@@ -8,12 +8,6 @@ The following sections show how to use the editor.
 
 1. [Download NGSPipes Editor](#head1)
 
-The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need:
-
-*  Java Runtime Environment (JRE), version 8, which can be obtained from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
-
-Download the editor from [here](https://github.com/ngspipes/editor/releases).
-
 2. [Init NGSPipes Editor](#head2)
 
 3. [NFSPipes Editor Sections](#head3)
@@ -30,7 +24,23 @@ Download the editor from [here](https://github.com/ngspipes/editor/releases).
 
 ###<a name="head1"></a> 1. Download NGSPipes Editor
 
+
+The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need:
+
+*  Java Runtime Environment (JRE), version 8, which can be obtained from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+Download the editor from [here](https://github.com/ngspipes/editor/releases).
+
 ###<a name="head2"></a> 2. Init NGSPipes Editor
+
+To run the editor, you can simple double click on the editor file or execute the following command in the command line
+
+java -jar Editor-1.0.jar.
+
+If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
+
+ 
+
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections
 

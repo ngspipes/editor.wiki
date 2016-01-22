@@ -85,7 +85,7 @@ These sections are pointed out in Figure 7.
 
 Figure 7
 
-The utilitaries section includes all the buttons for executing the utilitary actions, such as Ok
+The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory.
 
 ###<a name="head4"></a> 4. Select the tools' repository
 

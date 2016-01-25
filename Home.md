@@ -101,7 +101,7 @@ More specifically,
 
 ###<a name="head4"></a> 4. Select the tools' repository
 
-In the repository section, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the tool section (in Figure5, Velvet is selected and the tool section is at the bottom,
+In the repository section, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the tool section (in Figure5, Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option open a new window with all the information available on the repository, as depicted in Figure 8.
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 

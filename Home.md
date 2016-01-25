@@ -87,6 +87,18 @@ Figure 7
 
 The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
+More specifically,
+
+*  `New` button - Create a new pipeline;
+*  `Open` button - Open an existent pipeline;
+* `Save` button - Save the active pipeline;
+* `Save All`button - Save all the open pipelines;
+* `Close` button - Close the active pipeline;
+* `Close All` button - Close all the open pipelines;
+* `Generate` button - Generate the pipeline, _i.e._, generate the file with extension `.pipes` for the active pipeline. With this action, the user is asked to define the input and output directory. Also, it is asked to the user if it is allowed to copy the input files that are not already in the Input directory.
+* `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button.
+
+
 ###<a name="head4"></a> 4. Select the tools' repository
 
 In

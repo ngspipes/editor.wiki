@@ -95,13 +95,13 @@ More specifically,
 * `Save All`button - Save all the open pipelines;
 * `Close` button - Close the active pipeline;
 * `Close All` button - Close all the open pipelines;
-* `Generate` button - Generate the pipeline in the NGSPipes language, _i.e._, generate the file with extension `.pipes` for the active pipeline. This file is essential for executing the pipeline with the NGSPipes Engine (see https://github.com/ngspipes/engine/wiki for more information). With this action, the user is asked for defining the input and output directory. Also, it is asked to the user if it is allowed to copy the input files that are not already in the Input directory. 
+* `Generate` button - Generate the pipeline in the NGSPipes language, _i.e._, generate the file with extension `.pipes` for the active pipeline. This file is essential for executing the pipeline with the NGSPipes Engine (see https://github.com/ngspipes/engine/wiki for more information). With this action, the user is asked for defining the input and output directory. It is alked if it is allowed to copy the input files that are not already in the Input directory. 
 * `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button. 
 
 
 ###<a name="head4"></a> 4. Select the tools' repository
 
-In
+In the repository section, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the tool section (in Figure5, Velvet is selected and the tool section is at the bottom,
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 

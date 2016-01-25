@@ -2,7 +2,7 @@
 
 The NGSPipes Editor is a user-friendly editor for graphically define pipelines. Using this editor is very simple to define each processing step of the pipeline (i.e. a command) as well as the data to be used at each step (i.e., arguments). 
 
-The following sections show how to use the editor.
+The following sections show how to use the editor. 
 
 ###Index
 
@@ -25,7 +25,7 @@ The following sections show how to use the editor.
 ###<a name="head1"></a> 1. Download NGSPipes Editor
 
 
-The NGSPipes Editor is a Java Aplication. To deploy this it in your system you need:
+The NGSPipes Editor is a Java Application. To deploy this it in your system you need:
 
 *  Java Runtime Environment (JRE), version 8, which can be obtained from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
@@ -85,11 +85,16 @@ These sections are pointed out in Figure 7.
 
 Figure 7
 
-The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory.
+The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory. There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head) for more information)
 
 ###<a name="head4"></a> 4. Select the tools' repository
 
-###<a name="head5"></a> 5. Load an existing pipeline
+###<a name="head5"></a> 5. Creating a new Pipeline
 
-###<a name="head6"></a> 6. Multiple loaded pipelines
+###<a name="head6"></a> 6. Generate the final pipeline version to execute
+
+
+###<a name="head7"></a> 7. Loading an existing pipeline
+
+###<a name="head8"></a> 8. Multiple loaded pipelines
 

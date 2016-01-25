@@ -85,9 +85,11 @@ These sections are pointed out in Figure 7.
 
 Figure 7
 
-The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory. There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head) for more information)
+The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
 ###<a name="head4"></a> 4. Select the tools' repository
+
+In
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 

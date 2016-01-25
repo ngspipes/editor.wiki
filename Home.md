@@ -95,8 +95,8 @@ More specifically,
 * `Save All`button - Save all the open pipelines;
 * `Close` button - Close the active pipeline;
 * `Close All` button - Close all the open pipelines;
-* `Generate` button - Generate the pipeline, _i.e._, generate the file with extension `.pipes` for the active pipeline. With this action, the user is asked to define the input and output directory. Also, it is asked to the user if it is allowed to copy the input files that are not already in the Input directory.
-* `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button.
+* `Generate` button - Generate the pipeline in the NGSPipes language, _i.e._, generate the file with extension `.pipes` for the active pipeline. This file is essential for executing the pipeline with the NGSPipes Engine (see https://github.com/ngspipes/engine/wiki for more information). With this action, the user is asked for defining the input and output directory. Also, it is asked to the user if it is allowed to copy the input files that are not already in the Input directory. 
+* `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button. 
 
 
 ###<a name="head4"></a> 4. Select the tools' repository

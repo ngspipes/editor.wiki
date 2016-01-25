@@ -41,26 +41,26 @@ If you have OSX and you you prefer the double click version to run the editor, i
 
 ![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
 
-Figure 1
+****Figure 1
 
 Then, go to the System Preferences and choose "Security and Privacy"
 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
 
-Figure 2
+****Figure 2
 
 The select the button "Open anyway"
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
 
-Figure 3
+****Figure 3
 
 The initial GUI that appears from editor is the following:
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481598/2047c2fa-c042-11e5-866b-02cf46b2dc9f.png)
 
-Figure 4
+****Figure 4
 
 In the following sections will explain how to use the editor.
 
@@ -71,11 +71,11 @@ When defining a new pipeline (we will explain how to define a new pipeline in th
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481511/a8bc09ee-c041-11e5-8559-7d1fe010671c.png)
 
-Figure 5
+****Figure 5
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12481812/9abc28e0-c043-11e5-9da2-2f9c72243212.png)
 
-Figure 6
+****Figure 6
 
 
 The NGSPipes Editor is composed of 5 sections: utilitaries; repository; tools; commands; pipeline and menu bar.
@@ -83,7 +83,7 @@ These sections are pointed out in Figure 7.
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12482135/e43e8e2a-c045-11e5-8386-f64b678c89df.png)
 
-Figure 7
+****Figure 7
 
 The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
@@ -105,7 +105,7 @@ In the repository section, the user may explore all the tools that are available
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
 
-Figure 8
+****Figure 8
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 

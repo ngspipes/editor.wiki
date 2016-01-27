@@ -134,6 +134,11 @@ In order to create a new pipeline, after selecting the ` tools' repository`, ple
 
 
 
+After defining the directory where the pipeline is kept and the name of the pipeline, it will appear the **pipeline section**, as depicted in the following Figure.
+
+![](https://cloud.githubusercontent.com/assets/1495120/12617738/e28e3414-c508-11e5-8926-1720d22bde41.png)
+
+**<a name="fig12">Figure 12</a>**
 
 The **pipeline section** has two panels, the _chain_ (Figure [5](#fig5)) and the _order_ panel (Figure [6](#fig6)). 
 In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For more information about chains, please see https://github.com/ngspipes/dsl/wiki. After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 

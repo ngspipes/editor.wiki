@@ -38,29 +38,35 @@ To run the editor, you can simple double click on the editor file or execute the
 ``java -jar Editor-1.0.jar``
 
 If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
-
+<a name="fig1">
 ![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
+</a>
 
-**<a name="fig1">Figure 1</a>**
+**Figure 1**
 
 Then, go to the System Preferences and choose "Security and Privacy"
 
-
+<a name="fig2">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
+</a>
 
-**<a name="fig2">Figure 2</a>**
+**Figure 2**
 
 The select the button "Open anyway"
 
+<a name="fig3">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
+</a>
 
-**<a name="fig3">Figure 3</a>**
+**Figure 3**
 
 The initial GUI that appears from editor is the following:
 
+<a name="fig4">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481598/2047c2fa-c042-11e5-866b-02cf46b2dc9f.png)
+</a>
 
-**<a name="fig4">Figure 4</a>**
+**Figure 4**
 
 In the following sections will explain how to use the editor.
 
@@ -73,17 +79,20 @@ When defining a new pipeline (we will explain how to define a new pipeline in th
 </a>
 **Figure 5**
 
+<a name="fig6">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481812/9abc28e0-c043-11e5-9da2-2f9c72243212.png)
+</a>
 
-**<a name="fig6">Figure 6</a>**
+**Figure 6**
 
 
 The NGSPipes Editor is composed of 5 sections: utilities; repository; tools; commands; pipeline and menu bar.
 These sections are pointed out in Figure 7.
-
+<a name="fig7">
 ![](https://cloud.githubusercontent.com/assets/1495120/12482135/e43e8e2a-c045-11e5-8386-f64b678c89df.png)
+</a>
 
-**<a name="fig7">Figure 7</a>**
+**Figure 7**
 
 The **utilities section** includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
@@ -104,23 +113,29 @@ More specifically,
 When the Editor starts, it loads a local repository that is included within the tool. However, user can select other repository, either local or remote. To select other repository, go to the menu `Repository` and select `Change repository`.
 In the version 1 of the Editor, there are four types that are supported, as depicted in Figure [8](#fig8).
 
+<a name="fig8">
 ![](https://cloud.githubusercontent.com/assets/1495120/12616409/eb5c9d3e-c502-11e5-841d-199286f275c3.png)
+</a>
 
-**<a name="fig8">Figure 8</a>**
+**Figure 8**
 
 The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the tools' repository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
 
 Then, it is possible to observe the **repository section** on Figure [9](#fig9). 
 
+<a name="fig9">
 ![](https://cloud.githubusercontent.com/assets/1495120/12617103/1ba97fea-c506-11e5-8453-2ed3260d8499.png)
+</a>
 
-**<a name="fig9">Figure 9</a>**
+**Figure 9**
 
 In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [10](#fig10).
 
+<a name="fig10">
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
+</a>
 
-**<a name="fig10">Figure 10</a>**
+**Figure 10**
 
 The other sections, namely the **pipeline** and **command** sections will be detailed in section [5](#head5).
 
@@ -128,17 +143,21 @@ The other sections, namely the **pipeline** and **command** sections will be det
 
 In order to create a new pipeline, after selecting the ` tools' repository`, please select the button with a plus (in the utilities section) or go to the menu `File` and select the option `new`.
 
+<a name="fig11">
 ![](https://cloud.githubusercontent.com/assets/1495120/12617431/92f24db0-c507-11e5-8d85-602125109c12.png)
+</a>
 
-**<a name="fig11">Figure 11</a>**
+**Figure 11**
 
 
 
 After defining the directory where the pipeline is kept and the name of the pipeline, it will appear the **pipeline section**, as depicted in the following Figure.
 
+<a name="fig12">
 ![](https://cloud.githubusercontent.com/assets/1495120/12617738/e28e3414-c508-11e5-8926-1720d22bde41.png)
+</a>
 
-**<a name="fig12">Figure 12</a>**
+**Figure 12**
 
 The **pipeline section** has two panels, the _chain_ and the _order_ panel. 
 In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For instance, in (Figure [5](#fig5)) it was defined a chain between the `trimmomatic command` and the `velveth command` since the output file of the first one is an input file of the second one.
@@ -150,22 +169,25 @@ Before defining the chain, it is necessary to add the commands to execute within
 
 For defining the chain between two commands, it is necessary to drag the **blue icon** that appears in the command image within the `chain` panel, after a double click.
 
+<a name="fig13">
 ![](https://cloud.githubusercontent.com/assets/1495120/12618522/12355762-c50c-11e5-8207-8b86b7051d2c.png)
+</a>
 
-**<a name="fig13">Figure 13</a>**
+**Figure 13**
 
 Then it is necessary to select the **blue icon** and drag it to the command to which is to do the chain operation. After that, it will appear the following figure:
 
-
+<a name="fig14">
 ![](https://cloud.githubusercontent.com/assets/1495120/12618572/5cd02acc-c50c-11e5-8672-1ff70ec853bd.png)
-
-**<a name="fig14">Figure 14</a>**
+</a>
+**Figure 14**
 
 Here it is necessary to select the output to be chained as an argument to the other tool. After that, it is necessary to click on the *blue icon* and the chain action will be set and a black arrow will appear between both tools (see next Figure).
 
+<a name="fig15">
 ![](https://cloud.githubusercontent.com/assets/1495120/12618629/9ba3317c-c50c-11e5-9d3f-21b435aadb5d.png)
-
-**<a name="fig15">Figure 15</a>**
+</a>
+**Figure 15**
 
 
 After setting the required arguments of all commands added to the pipeline and setting all the chains,

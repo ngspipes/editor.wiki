@@ -101,6 +101,15 @@ More specifically,
 
 ###<a name="head4"></a> 4. Select the tools' repository
 
+When the Editor starts, it loads a local repository that is included within the tool. However, user can select other repository, either local or remote. To select other repository, go to the menu `Repository` and select `Change repository`.
+In the version 1 of the Editor, there are four types that are supported, as depicted in Figure 8.
+
+![](https://cloud.githubusercontent.com/assets/1495120/12616409/eb5c9d3e-c502-11e5-841d-199286f275c3.png)
+
+The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the respository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
+
+**<a name="fig8">Figure 8</a>**
+
 In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [8](#fig8).
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
@@ -112,10 +121,11 @@ In the _chain_ panel, the user can add or remove commands as well as set argumen
 
 The **pipeline section** will be more detailed in Section [5](#head5).
 
-
-
-
 ###<a name="head5"></a> 5. Creating a new Pipeline
+
+In order to create a new pipeline, please select the button with a plus (in the utilitaties section) or go to the menu `File` and select the option new.
+
+
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
 

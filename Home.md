@@ -152,16 +152,24 @@ For defining the chain between two commands, it is necessary to drag the **blue 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12618522/12355762-c50c-11e5-8207-8b86b7051d2c.png)
 
+**<a name="fig13">Figure 13</a>**
+
+Then it is necessary to select the **blue icon** and drag it to the command to which is to do the chain operation. After that, it will appear the following figure:
+
+
 ![](https://cloud.githubusercontent.com/assets/1495120/12618572/5cd02acc-c50c-11e5-8672-1ff70ec853bd.png)
+
+**<a name="fig14">Figure 14</a>**
+
+Here it is necessary to select the output to be chained as an argument to the other tool. After that, it is necessary to click on the *blue icon* and the chain action will be set and a black arrow will appear between both tools (see next Figure).
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12618629/9ba3317c-c50c-11e5-9d3f-21b435aadb5d.png)
 
+**<a name="fig15">Figure 15</a>**
 
 
-After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
-
-(Figure [6](#fig6)). 
-
+After setting the required arguments of all commands added to the pipeline and setting all the chains,
+the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution (see Figure [6](#fig6)). This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
 

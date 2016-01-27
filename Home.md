@@ -41,7 +41,7 @@ If you have OSX and you you prefer the double click version to run the editor, i
 
 ![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
 
-<a name="fig1">Figure 1</a>
+**<a name="fig1">Figure 1</a>**
 
 Then, go to the System Preferences and choose "Security and Privacy"
 

@@ -158,6 +158,8 @@ After defining the directory where the pipeline is kept and the name of the pipe
 ![](https://cloud.githubusercontent.com/assets/1495120/12617738/e28e3414-c508-11e5-8926-1720d22bde41.png)
 </a>
 
+The pipeline creation generates a file with extension `.wf`. This file keeps all information of a pipeline within the editor, not only the commands as well as the visual positions of the pipeline within the editor.
+
 **Figure 12**
 
 The **pipeline section** has two panels, the _chain_ and the _order_ panel. 
@@ -197,6 +199,9 @@ the user can observe in the _order_ panel one of the possible inferred orders of
 Moreover, in the editor's menu, selecting `help` and then the menu item `about`, it is possible to find some tutorial videos to help to use NGSPipes Editor.
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
+
+As mentioned before, the pipeline creation generates a file with extension `.wf`. This file keeps all information of a pipeline within the editor, not only the commands as well as the visual positions of the pipeline within the editor.
+
 
 
 ###<a name="head7"></a> 7. Loading an existing pipeline

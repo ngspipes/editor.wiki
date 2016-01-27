@@ -200,7 +200,7 @@ Moreover, in the editor's menu, selecting `help` and then the menu item `about`,
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
 
-As mentioned before, the pipeline creation generates a file with extension `.wf`. This file keeps all information of a pipeline within the editor, not only the commands as well as the visual positions of the pipeline within the editor.
+As mentioned before, the pipeline creation generates a file with extension `.wf` and with the name chosen by the user. This file keeps all information of a pipeline within the editor, not only the commands as well as its visual positions.
 
 
 

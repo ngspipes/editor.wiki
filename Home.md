@@ -68,7 +68,8 @@ The initial GUI that appears from editor is the following:
 
 **Figure 4**
 
-In the following sections will explain how to use the editor.
+In the following sections will explain how to use the editor. 
+Moreover, in the editor's menu, selecting `help` and then the menu item `about`, it is possible to find some tutorial videos to help to use NGSPipes Editor.
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections
 
@@ -192,6 +193,8 @@ Here it is necessary to select the output to be chained as an argument to the ot
 
 After setting the required arguments of all commands added to the pipeline and setting all the chains,
 the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution (see Figure [6](#fig6)). This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
+
+Moreover, in the editor's menu, selecting `help` and then the menu item `about`, it is possible to find some tutorial videos to help to use NGSPipes Editor.
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
 

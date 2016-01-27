@@ -150,6 +150,13 @@ Before defining the chain, it is necessary to add the commands to execute within
 
 For defining the chain between two commands, it is necessary to drag the **blue icon** that appears in the command image within the `chain` panel, after a double click.
 
+![](https://cloud.githubusercontent.com/assets/1495120/12618522/12355762-c50c-11e5-8207-8b86b7051d2c.png)
+
+![](https://cloud.githubusercontent.com/assets/1495120/12618572/5cd02acc-c50c-11e5-8672-1ff70ec853bd.png)
+
+![](https://cloud.githubusercontent.com/assets/1495120/12618629/9ba3317c-c50c-11e5-9d3f-21b435aadb5d.png)
+
+
 
 After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
 

@@ -85,7 +85,7 @@ These sections are pointed out in Figure 7.
 
 **<a name="fig7">Figure 7</a>**
 
-The utilitaries section includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
+The **utilitaries section** includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
 More specifically,
 
@@ -101,11 +101,19 @@ More specifically,
 
 ###<a name="head4"></a> 4. Select the tools' repository
 
-In the repository section, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the tool section (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [8](#fig8).
+In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [8](#fig8).
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
 
 **<a name="fig8">Figure 8</a>**
+
+The **pipeline section** has two panels, the _chain_ (Figure [5](#fig5)) and the _order_ panel (Figure [6](#fig6)). 
+In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For more information about chains, please see https://github.com/ngspipes/dsl/wiki. After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
+
+The **pipeline section** will be more detailed in Section [5](#head5).
+
+
+
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 

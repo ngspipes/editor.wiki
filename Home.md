@@ -102,19 +102,27 @@ More specifically,
 ###<a name="head4"></a> 4. Select the tools' repository
 
 When the Editor starts, it loads a local repository that is included within the tool. However, user can select other repository, either local or remote. To select other repository, go to the menu `Repository` and select `Change repository`.
-In the version 1 of the Editor, there are four types that are supported, as depicted in Figure 8.
+In the version 1 of the Editor, there are four types that are supported, as depicted in Figure [8](#fig8).
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12616409/eb5c9d3e-c502-11e5-841d-199286f275c3.png)
 
-The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the respository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
-
 **<a name="fig8">Figure 8</a>**
 
-In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [8](#fig8).
+The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the respository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
+
+Then, it is possible to observe the **repository section** on Figure [9](#fig9). 
+
+![](https://cloud.githubusercontent.com/assets/1495120/12617103/1ba97fea-c506-11e5-8453-2ed3260d8499.png)
+
+**<a name="fig9">Figure 9</a>**
+
+In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [10](#fig10).
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
 
-**<a name="fig8">Figure 8</a>**
+**<a name="fig10">Figure 10</a>**
+
+Notice that int the previous Figure, it already exists an active pipeline. The creation of a new pipeline will be detailed in the next section and the loading of an existing pipeline will be described in section [7](#head7).
 
 The **pipeline section** has two panels, the _chain_ (Figure [5](#fig5)) and the _order_ panel (Figure [6](#fig6)). 
 In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For more information about chains, please see https://github.com/ngspipes/dsl/wiki. After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 

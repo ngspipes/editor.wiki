@@ -78,14 +78,14 @@ When defining a new pipeline (we will explain how to define a new pipeline in th
 **<a name="fig6">Figure 6</a>**
 
 
-The NGSPipes Editor is composed of 5 sections: utilitaries; repository; tools; commands; pipeline and menu bar.
+The NGSPipes Editor is composed of 5 sections: utilities; repository; tools; commands; pipeline and menu bar.
 These sections are pointed out in Figure 7.
 
 ![](https://cloud.githubusercontent.com/assets/1495120/12482135/e43e8e2a-c045-11e5-8386-f64b678c89df.png)
 
 **<a name="fig7">Figure 7</a>**
 
-The **utilitaries section** includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
+The **utilities section** includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
 More specifically,
 
@@ -108,7 +108,7 @@ In the version 1 of the Editor, there are four types that are supported, as depi
 
 **<a name="fig8">Figure 8</a>**
 
-The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the respository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
+The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the tools' repository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
 
 Then, it is possible to observe the **repository section** on Figure [9](#fig9). 
 
@@ -122,16 +122,21 @@ In the **repository section**, the user may explore all the tools that are avail
 
 **<a name="fig10">Figure 10</a>**
 
-Notice that int the previous Figure, it already exists an active pipeline. The creation of a new pipeline will be detailed in the next section and the loading of an existing pipeline will be described in section [7](#head7).
-
-The **pipeline section** has two panels, the _chain_ (Figure [5](#fig5)) and the _order_ panel (Figure [6](#fig6)). 
-In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For more information about chains, please see https://github.com/ngspipes/dsl/wiki. After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
-
-The **pipeline section** will be more detailed in Section [5](#head5).
+The other sections, namely the **pipeline** and **command** sections will be detailed in section [5](#head5).
 
 ###<a name="head5"></a> 5. Creating a new Pipeline
 
-In order to create a new pipeline, please select the button with a plus (in the utilitaties section) or go to the menu `File` and select the option new.
+In order to create a new pipeline, after selecting the ` tools' repository`, please select the button with a plus (in the utilities section) or go to the menu `File` and select the option `new`.
+
+![](https://cloud.githubusercontent.com/assets/1495120/12617431/92f24db0-c507-11e5-8d85-602125109c12.png)
+
+**<a name="fig11">Figure 11</a>**
+
+
+
+
+The **pipeline section** has two panels, the _chain_ (Figure [5](#fig5)) and the _order_ panel (Figure [6](#fig6)). 
+In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For more information about chains, please see https://github.com/ngspipes/dsl/wiki. After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. After setting the required arguments of all commands added to the pipeline and setting all the chains, the user can observe in the _order_ panel one of the possible inferred orders of the pipeline execution. This order is given, assuring that command dependency and priority are preserved. For more information about command dependency and priority, please see https://github.com/ngspipes/tools/wiki. 
 
 
 

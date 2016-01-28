@@ -90,7 +90,7 @@ When defining a new pipeline (we will explain how to define a new pipeline in th
 The NGSPipes Editor is composed of 5 sections: utilities; repository; tools; commands; pipeline and menu bar.
 These sections are pointed out in Figure 7.
 <a name="fig7">
-![](https://cloud.githubusercontent.com/assets/1495120/12482135/e43e8e2a-c045-11e5-8386-f64b678c89df.png)
+![](https://cloud.githubusercontent.com/assets/1495120/12640750/84a4a7c0-c5a3-11e5-8986-202716d73197.png)
 </a>
 
 **Figure 7**

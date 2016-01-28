@@ -210,6 +210,11 @@ To load an existing pipeline, it is necessary to go to `File -> Open` and choose
 
 ###<a name="head8"></a> 8. Multiple loaded pipelines
 
+It is possible to have multiple loaded pipelines, but just one is active.
+
+
+![](https://cloud.githubusercontent.com/assets/1495120/12640476/0421eba4-c5a2-11e5-883b-8b0fe0edc1e5.png)
+
 
 
 

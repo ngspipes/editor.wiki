@@ -44,7 +44,7 @@ If you have OSX and you you prefer the double click version to run the editor, i
 
 **Figure 1**
 
-Then, go to the System Preferences and choose "Security and Privacy"
+Then, go to  "System Preferences" and choose "Security and Privacy"
 
 <a name="fig2">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
@@ -52,7 +52,7 @@ Then, go to the System Preferences and choose "Security and Privacy"
 
 **Figure 2**
 
-The select the button "Open anyway"
+Then select the button "Open anyway"
 
 <a name="fig3">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
@@ -68,12 +68,12 @@ The initial GUI that appears from editor is the following:
 
 **Figure 4**
 
-In the following sections will explain how to use the editor. 
+In the following sections it will be explained how to use the editor. 
 Moreover, in the editor's menu, selecting `help` and then the menu item `about`, it is possible to find some tutorial videos to help to use NGSPipes Editor.
 
 ###<a name="head3"></a> 3. NGSPipes Editor Sections
 
-When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5),  the editor environment will appear similar to one of Figures 5 and 6 (it depends on the edition that is being performed). 
+When defining a new pipeline (we will explain how to define a new pipeline in the Section [5](#head5)),  the editor environment will appear similar to one of Figures 5 and 6 (it depends on the edition that is being performed). 
 
 <a name="fig5">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481511/a8bc09ee-c041-11e5-8559-7d1fe010671c.png)
@@ -95,7 +95,7 @@ These sections are pointed out in Figure 7.
 
 **Figure 7**
 
-The **utilities section** includes all the buttons for executing the utilitary actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. It is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
+The **utilities section** includes all the buttons for executing the utilities actions, such as saving the active pipeline, closing it and generate the final version, when in this last case the user is asked to define the input and output directory ((see Section [6](#head6) for more information on pipeline generation). There are also in this section similar buttons for applying these actions for more than one workflow at the same time. Moreover, it is also in this section that exists a button for creating a new pipeline (see Section [5](#head5) for more information).
 
 More specifically,
 
@@ -105,7 +105,7 @@ More specifically,
 * `Save All`button - Save all the open pipelines;
 * `Close` button - Close the active pipeline;
 * `Close All` button - Close all the open pipelines;
-* `Generate` button - Generate the pipeline in the NGSPipes language, _i.e._, generate the file with extension `.pipes` for the active pipeline. This file is essential for executing the pipeline with the NGSPipes Engine (see https://github.com/ngspipes/engine/wiki for more information). With this action, the user is asked for defining the input and output directory. It is alked if it is allowed to copy the input files that are not already in the Input directory. 
+* `Generate` button - Generate the pipeline in the NGSPipes language, _i.e._, generate the file with extension `.pipes` for the active pipeline. This file is essential for executing the pipeline with the NGSPipes Engine (see https://github.com/ngspipes/engine/wiki for more information). With this action, the user is asked for defining the input and output directory. It is asked if it is allowed to copy the input files that are not already in the Input directory. 
 * `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button. 
 
 
@@ -120,7 +120,7 @@ In the version 1 of the Editor, there are four types that are supported, as depi
 
 **Figure 8**
 
-The `Default` is local repository that is included within the tool. To specify other local repository, it is necessary to select the `Local` option and, with the `search button` select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of remote repository. For instance with the tools' repository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
+The `Default` is a local repository that is included within the tool. To specify other local repositories, it is necessary to select the `Local` option and, with the `search button`, select the path to the repository. Instead, to specify a remote one, it is necessary to select one of the following options, `github or uribased`, depending on the type of the remote repository. For instance with the tools' repository example, namely https://github.com/ngspipes/tools, please select the option `github`, with the URL `https://github.com/ngspipes/tools`.
 
 Then, it is possible to observe the **repository section** on Figure [9](#fig9). 
 
@@ -130,7 +130,7 @@ Then, it is possible to observe the **repository section** on Figure [9](#fig9).
 
 **Figure 9**
 
-In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly to the tool. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [10](#fig10).
+In the **repository section**, the user may explore all the tools that are available on the repository, as well as filter them by name. It is also possible to obtain the description of a tool if we place the mouse over the tool's logotype. Selecting a tool, will open the **tool section** (in Figure [5](#fig5), Velvet is selected and the tool section is at the bottom, centered), where is possible to navigate over all the commands available within that tool. In some cases, the tool has only one command, as for instance the Trimmomatic tool. It is also possible to obtain the description of each command similarly as done for obtaining the tool description. In these sections, the user may obtain more information about a given tool, command, input or output, only by selecting a given item of one of these sections with the right button of the mouse and selecting the Description option. This option opens a new window with all the information available on the repository, as depicted in Figure [10](#fig10).
 
 <a name="fig10">
 ![](https://cloud.githubusercontent.com/assets/1495120/12568263/7bc82796-c3bc-11e5-8ecd-f22c4bbde2e4.png)
@@ -165,7 +165,7 @@ The pipeline creation generates a file with extension `.wf`. This file keeps all
 The **pipeline section** has two panels, the _chain_ and the _order_ panel. 
 In the _chain_ panel, the user can add or remove commands as well as set arguments and chains. For instance, in (Figure [5](#fig5)) it was defined a chain between the `trimmomatic command` and the `velveth command` since the output file of the first one is an input file of the second one.
 For more information about chains, please see https://github.com/ngspipes/dsl/wiki.
-Before defining the chain, it is necessary to add the commands to execute within the pipeline. Adding a new command to the `chain panel` (notice that is necessary to previously define in the `repository section` select the tool and then in the `tool section` select the command) is simply done by a _drag and drop_ action.
+Before defining the chain, it is necessary to add the commands to execute within the pipeline. Adding a new command to the `chain panel` (notice that is necessary to previously select the tool in the `repository section` and then in the `tool section` select the command) is simply done by a _drag and drop_ action.
 
 
  After adding a command and double clicking on it, it appears the **command section** (see the right size of Figure [5](#fig5)). This section only appears when the user does a double click on a command over the _chain_ panel. In the **command section**,  the user can set the arguments of the selected commands as well as to confirm its generated output file names. 
@@ -200,7 +200,7 @@ Moreover, in the editor's menu, selecting `help` and then the menu item `about`,
 
 ###<a name="head6"></a> 6. Generate the final pipeline version to execute
 
-As mentioned before, the pipeline creation generates a file with extension `.wf` and with the name chosen by the user. This file keeps all information of a pipeline within the editor, not only the commands as well as its visual positions.
+As mentioned before, creating a new pipeline generates a file with extension `.wf` and with the name chosen by the user. This file keeps all information of a pipeline within the editor, not only the commands as well as its visual positions.
 
 However, if the user wants to execute the pipeline in the NGSPipes Engine (https://github.com/ngspipes/engine/wiki), it is necessary to produce a file with extension `.pipes`. This file is written using the NGSPipes language (https://github.com/ngspipes/dsl/wiki) and thus does not have visual information. For producing the file with extension `.pipes` it is necessary to select the generate button or go to `File -> Generate pipeline`.
 

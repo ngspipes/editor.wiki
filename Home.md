@@ -8,7 +8,7 @@ The following sections show how to use the editor.
 
 1. [Download NGSPipes Editor](#head1)
 
-2. [Execute NGSPipes Editor](#head2)
+2. [Execute NGSPipes Editor](#execute)
 
 3. [NFSPipes Editor Sections](#head3)
 
@@ -31,7 +31,7 @@ The NGSPipes Editor is a Java Application. To deploy this it in your system you 
 
 Download the editor from [here](https://github.com/ngspipes/editor/releases).
 
-###<a name="head2"></a> 2. Execute NGSPipes Editor
+###<a name="execute"></a> 2. Execute NGSPipes Editor
 
 To run the editor, you can simple double click on the editor file or execute the following command in the command line
 

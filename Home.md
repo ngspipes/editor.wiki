@@ -202,9 +202,14 @@ Moreover, in the editor's menu, selecting `help` and then the menu item `about`,
 
 As mentioned before, the pipeline creation generates a file with extension `.wf` and with the name chosen by the user. This file keeps all information of a pipeline within the editor, not only the commands as well as its visual positions.
 
-
+However, if the user wants to execute the pipeline in the NGSPipes Engine (https://github.com/ngspipes/engine/wiki), it is necessary to produce a file with extension `.pipes`. This file is written using the NGSPipes language (https://github.com/ngspipes/dsl/wiki) and thus does not have visual information. For producing the file with extension `.pipes` it is necessary to select the generate button or go to `File -> Generate pipeline`.
 
 ###<a name="head7"></a> 7. Loading an existing pipeline
 
+To load an existing pipeline, it is necessary to go to `File -> Open` and choose a pipeline file (with extension `.wf`) or select the open button.
+
 ###<a name="head8"></a> 8. Multiple loaded pipelines
+
+
+
 

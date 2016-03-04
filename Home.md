@@ -12,7 +12,7 @@ The following sections show how to use the editor.
 
 3. [NFSPipes Editor Sections](#head3)
 
-4. [Select the tools' repository](#head4)
+4. [Select the tools repository](#head4)
 
 5. [Create a new pipeline](#head5)
 
@@ -109,7 +109,7 @@ More specifically,
 * `Generate All` button - Generate all the files with extension `.pipes` for all the active pipelines. For each pipeline it is applied the action of the `Generate` button. 
 
 
-###<a name="head4"></a> 4. Select the tools' repository
+###<a name="head4"></a> 4. Select the tools repository
 
 When the Editor starts, it loads a local repository that is included within the tool. However, user can select other repository, either local or remote. To select other repository, go to the menu `Repository` and select `Change repository`.
 In the version 1 of the Editor, there are four types that are supported, as depicted in Figure [8](#fig8).

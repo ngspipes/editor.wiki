@@ -29,36 +29,24 @@ The NGSPipes Editor is a Java Application. To deploy this it in your system you 
 
 *  Java Runtime Environment (JRE), version 8, which can be obtained from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-Download the editor from [here](https://github.com/ngspipes/editor/releases).
+Download the editor from [here](https://github.com/ngspipes/editor/releases/download/v1.0/editor-1.0.zip).
 
 ###<a name="execute"></a> 2. Execute NGSPipes Editor
 
-To run the editor, you can simple double click on the editor file or execute the following command in the command line
+To run the editor, and uncompress the downloaded file. Then
+you should have the following file tree:
+```
+ |-- editor-1.0\
+       |-- bin\
+          |-- editor        (CUI OSX/Linux run script)
+          |-- editor.bat    (CUI Window run script)
 
-``java -jar Editor-1.0.jar``
+       |-- lib\
+          |-- ...
 
-If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
-<a name="fig1">
-![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
-</a>
+Then you can simple double click on corresponding script.
 
-**Figure 1**
 
-Then, go to  "System Preferences" and choose "Security and Privacy"
-
-<a name="fig2">
-![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
-</a>
-
-**Figure 2**
-
-Then select the button "Open anyway"
-
-<a name="fig3">
-![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
-</a>
-
-**Figure 3**
 
 The initial GUI that appears from editor is the following:
 

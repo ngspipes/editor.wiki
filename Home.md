@@ -10,7 +10,7 @@ The following sections show how to use the editor.
 
 2. [Execute NGSPipes Editor](#execute)
 
-3. [NFSPipes Editor Sections](#head3)
+3. [NGSPipes Editor Sections](#head3)
 
 4. [Select the tools repository](#head4)
 
@@ -40,7 +40,6 @@ you should have the following file tree:
        |-- bin\
           |-- editor        (CUI OSX/Linux run script)
           |-- editor.bat    (CUI Window run script)
-
        |-- lib\
           |-- ...
 ```

@@ -43,7 +43,7 @@ you should have the following file tree:
 
        |-- lib\
           |-- ...
-
+```
 Then you can simple double click on corresponding script.
 
 

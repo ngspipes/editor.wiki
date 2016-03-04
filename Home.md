@@ -6,7 +6,7 @@ The following sections show how to use the editor.
 
 ###Index
 
-1. [Download NGSPipes Editor](#head1)
+1. [Download NGSPipes Editor](#download)
 
 2. [Execute NGSPipes Editor](#execute)
 
@@ -22,7 +22,7 @@ The following sections show how to use the editor.
 
 8. [Multiple loaded pipelines](#head8)
 
-###<a name="head1"></a> 1. Download NGSPipes Editor
+###<a name="download"></a> 1. Download NGSPipes Editor
 
 
 The NGSPipes Editor is a Java Application. To deploy this it in your system you need:

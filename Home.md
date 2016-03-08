@@ -45,7 +45,31 @@ you should have the following file tree:
 ```
 Then you can simple double click on corresponding script.
 
+If you have OSX and you you prefer the double click version to run the editor, it may appears, only the first time after you double click it, the following info:
+<a name="fig1">
+![Figure 1](https://cloud.githubusercontent.com/assets/1495120/12481114/d82ec584-c03e-11e5-89b7-991b2b94a1b5.png)
+</a>
 
+**Figure 1**
+
+Then, go to  "System Preferences" and choose "Security and Privacy"
+
+<a name="fig2">
+![](https://cloud.githubusercontent.com/assets/1495120/12481218/80709380-c03f-11e5-9d50-c21bb22fea56.png)
+</a>
+
+**Figure 2**
+
+Then select the button "Open anyway"
+
+-<a name="fig3">
+-![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
+-</a>
+ 
+-**Figure 3**
+ 
+ The initial GUI that appears from editor is the following:
+ 
 
 The initial GUI that appears from editor is the following:
 

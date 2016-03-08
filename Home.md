@@ -71,7 +71,7 @@ Then select the button "Open anyway"
  The initial GUI that appears from editor is the following:
  
 
-The initial GUI that appears from editor is the following:
+
 
 <a name="fig4">
 ![](https://cloud.githubusercontent.com/assets/1495120/12481598/2047c2fa-c042-11e5-866b-02cf46b2dc9f.png)

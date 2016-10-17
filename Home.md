@@ -65,8 +65,11 @@ Then select the button "Open anyway"
 -<a name="fig3">
 -![](https://cloud.githubusercontent.com/assets/1495120/12481272/d732bdd8-c03f-11e5-89c5-6974ff9ba482.png)
 -</a>
+
+**Notice that depending on the MAC OS version, it may be necessary to unlock to make changes and to select the option "Allow apps downloaded from Anywhere**
+
  
--**Figure 3**
+**Figure 3**
  
  The initial GUI that appears from editor is the following:
  

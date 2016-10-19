@@ -234,7 +234,12 @@ It is possible to have multiple loaded pipelines, but just one is active.
 
 ###<a name="head9"></a> 9. Error Reporting
 
+Each argument of a command of a given tool has a type and may be or not optional. 
+The type of each argument must be one of the following: integer number (int); file (file); text (string); real number (double) or a directory (directory). When the user assigns an incompatible type to a given argument, the editor will generate an error message to report that situation. An example of this situation is depicted in the following figure:
+
 ![](https://cloud.githubusercontent.com/assets/1495120/19511056/94b39440-95dd-11e6-8b5f-c5cf439ff423.png)
+
+The isRequired property, which can be defined as true or false, indicates if is necessary to set a value to this argument or is an optional argument.
 
 ![](https://cloud.githubusercontent.com/assets/1495120/19511108/c28c0c1c-95dd-11e6-8b65-47b31f0e193e.png)
 

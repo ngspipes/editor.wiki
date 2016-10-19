@@ -234,3 +234,7 @@ It is possible to have multiple loaded pipelines, but just one is active.
 
 ###<a name="head9"></a> 9. Error Reporting
 
+![](https://cloud.githubusercontent.com/assets/1495120/19511056/94b39440-95dd-11e6-8b5f-c5cf439ff423.png)
+
+![](https://cloud.githubusercontent.com/assets/1495120/19511108/c28c0c1c-95dd-11e6-8b65-47b31f0e193e.png)
+

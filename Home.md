@@ -239,7 +239,9 @@ The type of each argument must be one of the following: integer number (int); fi
 
 ![](https://cloud.githubusercontent.com/assets/1495120/19511056/94b39440-95dd-11e6-8b5f-c5cf439ff423.png)
 
-The isRequired property, which can be defined as true or false, indicates if is necessary to set a value to this argument or is an optional argument.
+
+If the user does not set a compatible value to a required (not optional) argument, the editor will also
+generate an error message to report that situation, when generating the pipeline specification (pressing the generate button). 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/19511108/c28c0c1c-95dd-11e6-8b65-47b31f0e193e.png)
 

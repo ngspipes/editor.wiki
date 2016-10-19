@@ -22,6 +22,8 @@ The following sections show how to use the editor.
 
 8. [Multiple loaded pipelines](#head8)
 
+9. [Error Reporting](#head9)
+
 ###<a name="download"></a> 1. Download NGSPipes Editor
 
 
@@ -230,5 +232,5 @@ It is possible to have multiple loaded pipelines, but just one is active.
 ![](https://cloud.githubusercontent.com/assets/1495120/12640476/0421eba4-c5a2-11e5-883b-8b0fe0edc1e5.png)
 
 
-
+###<a name="head9"></a> 9. Error Reporting
 

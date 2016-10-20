@@ -24,6 +24,8 @@ The following sections show how to use the editor.
 
 9. [Error Reporting](#head9)
 
+10. [Multiple inputs] (#head10)
+
 ###<a name="download"></a> 1. Download NGSPipes Editor
 
 
@@ -240,9 +242,17 @@ The type of each argument must be one of the following: integer number; file; te
 
 ![](https://cloud.githubusercontent.com/assets/1495120/19511056/94b39440-95dd-11e6-8b5f-c5cf439ff423.png)
 
-
 If the user does not set a compatible value to a required argument, the editor will also
 generate an error message to report that situation, when generating the pipeline specification (pressing the generate button). 
 
 ![](https://cloud.githubusercontent.com/assets/1495120/19511108/c28c0c1c-95dd-11e6-8b65-47b31f0e193e.png)
 
+
+###<a name="head10"></a> 10. Multiple inputs
+
+The tools can produce multiple outputs. These tools also might require multiple inputs coming from different tools or the same tool. When the multiple inputs are from the same tool, NGSPipes supports it by adding a numbered label on the arrow.
+This functionality is depicted in the following figure:
+
+![] (https://cloud.githubusercontent.com/assets/1495120/19566045/db25483e-96e0-11e6-9798-021c448c1f11.png)
+
+Notice that this label is only visible when one of the tools is selected.
